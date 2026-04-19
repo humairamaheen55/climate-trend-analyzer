@@ -1,0 +1,10 @@
+# Ignore large datasets
+data/raw/
+data/processed/
+
+# Ignore environment
+venv/
+__pycache__/
+
+# Ignore system files
+.DS_Store
